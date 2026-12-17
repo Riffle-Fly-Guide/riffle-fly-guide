@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T21:00:06.523322+00:00",
+  "generatedAt": "2026-12-17T17:53:56.517535+00:00",
   "sourceStatus": {
     "usgs": "live where gage IDs are mapped",
     "nws": "live point/hourly forecasts",
     "reports": "manual placeholders"
   },
   "quality": {
-    "successfulForecasts": 8,
-    "successfulUsgs": 1,
+    "successfulForecasts": 12,
+    "successfulUsgs": 10,
     "totalReaches": 12
   },
   "reaches": [
@@ -16,129 +16,248 @@
       "forecast": [
         {
           "label": "Morning",
-          "temp": "42F",
-          "wind": "8 mph",
+          "temp": "32F",
+          "wind": "2 mph",
           "note": "mostly sunny"
         },
         {
           "label": "Midday",
-          "temp": "43F",
-          "wind": "8 mph",
-          "note": "mostly sunny"
+          "temp": "38F",
+          "wind": "2 mph",
+          "note": "sunny"
         },
         {
           "label": "Afternoon",
-          "temp": "42F",
-          "wind": "9 mph",
+          "temp": "37F",
+          "wind": "3 mph",
           "note": "sunny"
         },
         {
           "label": "Evening",
-          "temp": "36F",
-          "wind": "6 mph",
+          "temp": "31F",
+          "wind": "1 mph",
           "note": "mostly cloudy"
         }
       ],
-      "sourceErrors": [
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
-      ],
-      "status": "limited",
-      "score": 54,
+      "sourceErrors": [],
+      "flow": "235 cfs",
+      "flowSourceSite": "13206000",
+      "flowCfs": 235,
+      "gageHeight": "3.25 ft",
+      "gageHeightSourceSite": "13206000",
+      "gageHeightFt": 3.25,
+      "status": "watch",
+      "score": 68,
       "pressure": "forecast-driven",
       "weather": "mostly sunny",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is usable but below the ideal range (300-900 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "boise-south-fork",
-      "forecast": [],
-      "sourceErrors": [
-        "NWS: HTTP Error 502: Bad Gateway",
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
+      "forecast": [
+        {
+          "label": "Morning",
+          "temp": "25F",
+          "wind": "5 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Midday",
+          "temp": "36F",
+          "wind": "5 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Afternoon",
+          "temp": "30F",
+          "wind": "6 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Evening",
+          "temp": "22F",
+          "wind": "3 mph",
+          "note": "partly cloudy"
+        }
       ],
-      "status": "skip",
-      "score": 43,
+      "sourceErrors": [],
+      "flow": "290 cfs",
+      "flowSourceSite": "13190500",
+      "flowCfs": 290,
+      "gageHeight": "3.02 ft",
+      "gageHeightSourceSite": "13190500",
+      "gageHeightFt": 3.02,
+      "water": "46F",
+      "waterTempSourceSite": "13190500",
+      "waterTempF": 46.2,
+      "status": "limited",
+      "score": 65,
       "pressure": "forecast-driven",
-      "weather": "forecast pending",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, weather forecast is missing, gage confidence is moderate."
+      "weather": "mostly sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is below this reach's usable range (300-2,200 cfs), water temperature is productive for trout, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "boise-middle-fork",
-      "forecast": [],
-      "sourceErrors": [
-        "NWS: HTTP Error 502: Bad Gateway",
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
+      "forecast": [
+        {
+          "label": "Morning",
+          "temp": "19F",
+          "wind": "2 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Midday",
+          "temp": "33F",
+          "wind": "2 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Afternoon",
+          "temp": "28F",
+          "wind": "2 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Evening",
+          "temp": "18F",
+          "wind": "2 mph",
+          "note": "mostly cloudy"
+        }
       ],
-      "status": "skip",
-      "score": 43,
+      "sourceErrors": [],
+      "flow": "304 cfs",
+      "flowSourceSite": "13185000",
+      "flowCfs": 304,
+      "gageHeight": "5.25 ft",
+      "gageHeightSourceSite": "13185000",
+      "gageHeightFt": 5.25,
+      "status": "watch",
+      "score": 75,
       "pressure": "forecast-driven",
-      "weather": "forecast pending",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, weather forecast is missing, gage confidence is moderate."
+      "weather": "sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is in this reach's ideal range (250-900 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "henrys-fork-box",
-      "forecast": [],
-      "sourceErrors": [
-        "NWS: HTTP Error 502: Bad Gateway",
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
+      "forecast": [
+        {
+          "label": "Morning",
+          "temp": "16F",
+          "wind": "3 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Midday",
+          "temp": "20F",
+          "wind": "5 mph",
+          "note": "slight chance light snow"
+        },
+        {
+          "label": "Afternoon",
+          "temp": "17F",
+          "wind": "6 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Evening",
+          "temp": "10F",
+          "wind": "2 mph",
+          "note": "partly cloudy"
+        }
       ],
+      "sourceErrors": [],
+      "flow": "96 cfs",
+      "flowSourceSite": "13042500",
+      "flowCfs": 96,
+      "gageHeight": "2.04 ft",
+      "gageHeightSourceSite": "13042500",
+      "gageHeightFt": 2.04,
       "status": "skip",
-      "score": 43,
+      "score": 55,
       "pressure": "forecast-driven",
-      "weather": "forecast pending",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, weather forecast is missing, gage confidence is moderate."
+      "weather": "mostly sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is below this reach's usable range (400-1,800 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "henrys-fork-ranch",
-      "forecast": [],
-      "sourceErrors": [
-        "NWS: HTTP Error 502: Bad Gateway",
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
+      "forecast": [
+        {
+          "label": "Morning",
+          "temp": "14F",
+          "wind": "0 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Midday",
+          "temp": "20F",
+          "wind": "2 mph",
+          "note": "mostly sunny"
+        },
+        {
+          "label": "Afternoon",
+          "temp": "18F",
+          "wind": "5 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Evening",
+          "temp": "9F",
+          "wind": "1 mph",
+          "note": "partly cloudy"
+        }
       ],
+      "sourceErrors": [],
+      "flow": "96 cfs",
+      "flowSourceSite": "13042500",
+      "flowCfs": 96,
+      "gageHeight": "2.04 ft",
+      "gageHeightSourceSite": "13042500",
+      "gageHeightFt": 2.04,
       "status": "skip",
-      "score": 43,
+      "score": 55,
       "pressure": "forecast-driven",
-      "weather": "forecast pending",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, weather forecast is missing, gage confidence is moderate."
+      "weather": "mostly sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is below this reach's usable range (400-1,600 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "snake-south-fork-canyon",
       "forecast": [
         {
           "label": "Morning",
-          "temp": "19F",
-          "wind": "6 mph",
-          "note": "mostly cloudy"
+          "temp": "18F",
+          "wind": "2 mph",
+          "note": "sunny"
         },
         {
           "label": "Midday",
-          "temp": "29F",
-          "wind": "3 mph",
+          "temp": "22F",
+          "wind": "2 mph",
           "note": "sunny"
         },
         {
           "label": "Afternoon",
-          "temp": "26F",
+          "temp": "22F",
           "wind": "3 mph",
           "note": "sunny"
         },
         {
           "label": "Evening",
-          "temp": "18F",
-          "wind": "7 mph",
+          "temp": "16F",
+          "wind": "3 mph",
           "note": "partly cloudy"
         }
       ],
       "sourceErrors": [],
-      "flow": "849 cfs",
+      "flow": "912 cfs",
       "flowSourceSite": "13032500",
-      "flowCfs": 849,
-      "gageHeight": "4.34 ft",
+      "flowCfs": 912,
+      "gageHeight": "4.39 ft",
       "gageHeightSourceSite": "13032500",
-      "gageHeightFt": 4.34,
+      "gageHeightFt": 4.39,
       "status": "skip",
       "score": 55,
       "pressure": "forecast-driven",
-      "weather": "mostly cloudy",
+      "weather": "sunny",
       "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is below this reach's usable range (6,000-18,000 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
@@ -146,145 +265,160 @@
       "forecast": [
         {
           "label": "Morning",
-          "temp": "33F",
-          "wind": "2 mph",
+          "temp": "20F",
+          "wind": "3 mph",
           "note": "mostly sunny"
         },
         {
           "label": "Midday",
-          "temp": "34F",
-          "wind": "2 mph",
+          "temp": "32F",
+          "wind": "3 mph",
           "note": "mostly sunny"
         },
         {
           "label": "Afternoon",
-          "temp": "28F",
-          "wind": "3 mph",
-          "note": "mostly sunny"
+          "temp": "31F",
+          "wind": "2 mph",
+          "note": "sunny"
         },
         {
           "label": "Evening",
-          "temp": "20F",
+          "temp": "22F",
           "wind": "3 mph",
-          "note": "clear"
+          "note": "mostly cloudy"
         }
       ],
-      "sourceErrors": [
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
-      ],
-      "status": "limited",
-      "score": 54,
+      "sourceErrors": [],
+      "flow": "116 cfs",
+      "flowSourceSite": "13139510",
+      "flowCfs": 116,
+      "gageHeight": "1.45 ft",
+      "gageHeightSourceSite": "13139510",
+      "gageHeightFt": 1.45,
+      "status": "watch",
+      "score": 68,
       "pressure": "forecast-driven",
       "weather": "mostly sunny",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is usable but below the ideal range (150-500 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "silver-creek-preserve",
       "forecast": [
         {
           "label": "Morning",
-          "temp": "19F",
+          "temp": "25F",
           "wind": "3 mph",
-          "note": "mostly clear"
-        },
-        {
-          "label": "Midday",
-          "temp": "30F",
-          "wind": "5 mph",
           "note": "mostly sunny"
         },
         {
+          "label": "Midday",
+          "temp": "33F",
+          "wind": "3 mph",
+          "note": "sunny"
+        },
+        {
           "label": "Afternoon",
-          "temp": "29F",
+          "temp": "31F",
           "wind": "6 mph",
           "note": "mostly sunny"
         },
         {
           "label": "Evening",
-          "temp": "23F",
-          "wind": "9 mph",
-          "note": "clear"
+          "temp": "25F",
+          "wind": "2 mph",
+          "note": "partly cloudy"
         }
       ],
-      "sourceErrors": [
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
-      ],
-      "status": "limited",
-      "score": 54,
+      "sourceErrors": [],
+      "flow": "95 cfs",
+      "flowSourceSite": "13150430",
+      "flowCfs": 95,
+      "gageHeight": "6.68 ft",
+      "gageHeightSourceSite": "13150430",
+      "gageHeightFt": 6.68,
+      "water": "34F",
+      "waterTempSourceSite": "13150430",
+      "waterTempF": 34.3,
+      "status": "watch",
+      "score": 70,
       "pressure": "forecast-driven",
-      "weather": "mostly clear",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
+      "weather": "mostly sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is in this reach's ideal range (80-180 cfs), water is very cold; trout may feed selectively or briefly, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "teton-drictor",
       "forecast": [
         {
           "label": "Morning",
-          "temp": "13F",
-          "wind": "3 mph",
-          "note": "mostly cloudy"
+          "temp": "9F",
+          "wind": "1 mph",
+          "note": "mostly sunny"
         },
         {
           "label": "Midday",
-          "temp": "27F",
-          "wind": "3 mph",
+          "temp": "18F",
+          "wind": "2 mph",
           "note": "sunny"
         },
         {
           "label": "Afternoon",
-          "temp": "21F",
+          "temp": "18F",
           "wind": "3 mph",
           "note": "sunny"
         },
         {
           "label": "Evening",
-          "temp": "13F",
-          "wind": "6 mph",
+          "temp": "11F",
+          "wind": "3 mph",
           "note": "partly cloudy"
         }
       ],
-      "sourceErrors": [
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
-      ],
-      "status": "limited",
-      "score": 54,
+      "sourceErrors": [],
+      "flow": "-999,999 cfs",
+      "flowSourceSite": "13052200",
+      "flowCfs": -999999,
+      "gageHeight": "1.82 ft",
+      "gageHeightSourceSite": "13052200",
+      "gageHeightFt": 1.82,
+      "status": "skip",
+      "score": 55,
       "pressure": "forecast-driven",
-      "weather": "mostly cloudy",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
+      "weather": "mostly sunny",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is below this reach's usable range (150-1,400 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     },
     {
       "id": "salmon-upper-stanley",
       "forecast": [
         {
           "label": "Morning",
-          "temp": "14F",
-          "wind": "0 mph",
-          "note": "mostly cloudy"
-        },
-        {
-          "label": "Midday",
-          "temp": "33F",
+          "temp": "2F",
           "wind": "0 mph",
           "note": "mostly sunny"
         },
         {
-          "label": "Afternoon",
-          "temp": "29F",
+          "label": "Midday",
+          "temp": "14F",
           "wind": "0 mph",
+          "note": "sunny"
+        },
+        {
+          "label": "Afternoon",
+          "temp": "16F",
+          "wind": "1 mph",
           "note": "mostly sunny"
         },
         {
           "label": "Evening",
-          "temp": "19F",
-          "wind": "9 mph",
-          "note": "mostly clear"
+          "temp": "13F",
+          "wind": "0 mph",
+          "note": "mostly cloudy"
         }
       ],
       "sourceErrors": [],
       "status": "skip",
       "score": 44,
       "pressure": "forecast-driven",
-      "weather": "mostly cloudy",
+      "weather": "mostly sunny",
       "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage or flow-range confidence still needs local validation."
     },
     {
@@ -292,25 +426,25 @@
       "forecast": [
         {
           "label": "Morning",
-          "temp": "38F",
-          "wind": "1 mph",
-          "note": "partly sunny"
+          "temp": "36F",
+          "wind": "2 mph",
+          "note": "mostly cloudy"
         },
         {
           "label": "Midday",
-          "temp": "38F",
-          "wind": "1 mph",
+          "temp": "42F",
+          "wind": "2 mph",
           "note": "partly sunny"
         },
         {
           "label": "Afternoon",
-          "temp": "36F",
+          "temp": "39F",
           "wind": "1 mph",
-          "note": "mostly sunny"
+          "note": "partly sunny"
         },
         {
           "label": "Evening",
-          "temp": "35F",
+          "temp": "36F",
           "wind": "2 mph",
           "note": "mostly cloudy"
         }
@@ -319,7 +453,7 @@
       "status": "skip",
       "score": 44,
       "pressure": "forecast-driven",
-      "weather": "partly sunny",
+      "weather": "mostly cloudy",
       "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage or flow-range confidence still needs local validation."
     },
     {
@@ -327,37 +461,41 @@
       "forecast": [
         {
           "label": "Morning",
-          "temp": "37F",
-          "wind": "3 mph",
-          "note": "mostly cloudy"
+          "temp": "34F",
+          "wind": "2 mph",
+          "note": "light snow likely"
         },
         {
           "label": "Midday",
-          "temp": "37F",
+          "temp": "36F",
           "wind": "3 mph",
-          "note": "mostly cloudy"
+          "note": "cloudy"
         },
         {
           "label": "Afternoon",
-          "temp": "33F",
-          "wind": "2 mph",
-          "note": "partly sunny"
+          "temp": "35F",
+          "wind": "3 mph",
+          "note": "cloudy"
         },
         {
           "label": "Evening",
-          "temp": "32F",
-          "wind": "6 mph",
-          "note": "light snow likely"
+          "temp": "34F",
+          "wind": "3 mph",
+          "note": "mostly cloudy"
         }
       ],
-      "sourceErrors": [
-        "USGS: <urlopen error [Errno 104] Connection reset by peer>"
-      ],
-      "status": "limited",
-      "score": 54,
+      "sourceErrors": [],
+      "flow": "504 cfs",
+      "flowSourceSite": "12414500",
+      "flowCfs": 504,
+      "gageHeight": "5.52 ft",
+      "gageHeightSourceSite": "12414500",
+      "gageHeightFt": 5.52,
+      "status": "watch",
+      "score": 68,
       "pressure": "forecast-driven",
-      "weather": "mostly cloudy",
-      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow gage is not yet mapped or did not return live CFS, water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
+      "weather": "light snow likely",
+      "why": "Condition score uses reach-specific flow range, trout temperature, weather, and gage confidence; flow is usable but below the ideal range (800-3,000 cfs), water temperature is missing, so temperature confidence is limited, forecast window is available, wind data is available, gage confidence is moderate."
     }
   ]
 }
